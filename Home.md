@@ -1,2 +1,2 @@
-[[Specification Language]]
-[[Grammar Symbol Attributes]]
+ * [[Specification Language]]
+ * [[Grammar Symbol Attributes]]
