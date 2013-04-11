@@ -20,7 +20,7 @@ struct DDAttributes {
     }
 }
 ```
-being defined to hold a symbol's attributes.
+being defined to hold symbols' attributes.
 ## Predefined Attribute Fields
 As can be seen from the above example there are three predefined fields:
  0. __ddLocation__ contains information about the location within the input text where the token appears (in the case where the object to which the attributes belong is a token) or (in the normal case) where the first token in its formation appears in the case of the object being a non terminal symbol,
