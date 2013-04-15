@@ -1,4 +1,5 @@
-    specification: [preamble] definitions "%%" production_rules [coda]. 
+    specification: [header [preamble]] definitions "%%" production_rules [coda]. 
+    header: "%{ <arbitrary D code> "%}".
     preamble: "%{ <arbitrary D code> "%}".
     coda: "%{ <arbitrary D code> "%}".
     definitions: [field_definitions] token_definitions [skip_definitions] [precedence_definitions]
