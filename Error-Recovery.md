@@ -3,11 +3,11 @@ Although it is not generally recommended (due to the difficulty of predicting ou
 MORE TO COME LATER
 
     class DDSyntaxErrorData {
-        DDToken unexpectedToken;
-        string matchedText;
+        DDToken unexpected_token;
+        string matched_text;
         DDCharLocation location;
-        DDToken[] expectedTokens;
-        uint skipCount;
+        DDToken[] expected_tokens;
+        uint skipped_count;
 
         override string toString() { ... }
 
