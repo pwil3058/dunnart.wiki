@@ -2,3 +2,7 @@ Semantic action code is D code attached to production/grammar rules between a __
 
 ## Access to Internal Parser State
 The semantic action code has read only access to the attributes of the symbols in the right hand side of the production via the symbol __$n__ where __n__ is the symbols position in the list (starting at 1) and read/write access to the attributes of the left hand side of the production via the symbol __$$__.  Before the semantic action code is called, the left hand side attributes are in the same state that would occur if the attributes of the first symbol in the production were copied across unchanged (so semantic action code is not required if this is all it would do).
+
+## Injecting Text Into the Input Stream
+
+In order to facilitate mechanisms similar to C's _#include_, the semantic action code has access to the function __dd_inject()__ which can be used to inject text into the input stream.  This function two strings as its arguments: the first of which is the text to be injected and the second is a label (e.g. the file path from whence the text came) to be used identify tokens that were extracted from this text.  This tool's own "%inject" mechanism was implemented using this feature.
