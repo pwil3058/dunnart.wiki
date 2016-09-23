@@ -90,3 +90,9 @@
         | ID !{errors |= Errors.undefinedVariables; $$.value = 0;!}
         | %error !{errors |= Errors.syntaxError;!}
         .
+
+# Splitting Specification Over Multiple Files
+
+The specification may be split over multiple files with each component being imported using the _injection_ statement:
+
+    %inject "<file path>".
